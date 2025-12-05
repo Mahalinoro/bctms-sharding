@@ -1,0 +1,9 @@
+Block Height,EpochID of this block,TxPool Size,# of all Txs in this block,# of Relay1 Txs in this block,# of Relay2 Txs in this block,TimeStamp - Propose (unixMill),TimeStamp - Commit (unixMill),"SUM of confirm latency (ms, All Txs)","SUM of confirm latency (ms, Relay1 Txs) (Duration: Relay1 proposed -> Relay1 Commit)","SUM of confirm latency (ms, Relay2 Txs) (Duration: Relay1 proposed -> Relay2 Commit)"
+1,0,4,34,27,3,1746686660146,1746686660197,40587,32232,3582
+2,0,4,92,14,75,1746686661150,1746686661195,201586,30641,164377
+3,0,0,31,8,23,1746686662148,1746686662189,98595,25431,73164
+4,0,0,33,8,23,1746686663148,1746686663188,137886,33423,96107
+5,0,0,20,0,20,1746686664148,1746686664188,103542,0,103542
+6,0,0,0,0,0,1746686665147,1746686665187,0,0,0
+7,0,0,0,0,0,1746686666148,1746686666188,0,0,0
+8,0,0,0,0,0,1746686667149,1746686667188,0,0,0

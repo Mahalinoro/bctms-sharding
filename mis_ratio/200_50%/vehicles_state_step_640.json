@@ -1,0 +1,1002 @@
+{
+    "veh0": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh1": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh2": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh3": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh4": {
+        "trust_level": 0.9461090789630702,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh5": {
+        "trust_level": 0.7055706623085352,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh6": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh7": {
+        "trust_level": 0.8108037878392355,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh8": {
+        "trust_level": 0.8607079764250579,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh9": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh10": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh11": {
+        "trust_level": 0.545923145368145,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh12": {
+        "trust_level": 0.6104840099545408,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh13": {
+        "trust_level": 0.7212339110678276,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh14": {
+        "trust_level": 0.4512176724413799,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh15": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh16": {
+        "trust_level": 0.9419996161840872,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh17": {
+        "trust_level": 0.951229424500714,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh18": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh19": {
+        "trust_level": 0.6785646892756725,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh20": {
+        "trust_level": 0.6765681907753437,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh21": {
+        "trust_level": 0.3424800495326585,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh22": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh23": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh24": {
+        "trust_level": 0.910707976425058,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh25": {
+        "trust_level": 1,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh26": {
+        "trust_level": 0.7199673782158359,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh27": {
+        "trust_level": 0.951229424500714,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh28": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh29": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh30": {
+        "trust_level": 0.7402096884660667,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh31": {
+        "trust_level": 0.44593277011470883,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh32": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh33": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh34": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh35": {
+        "trust_level": 0.9285646892756727,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh36": {
+        "trust_level": 0.951229424500714,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh37": {
+        "trust_level": 0.7617500333084527,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh38": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh39": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh40": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh41": {
+        "trust_level": 0.8361225544982066,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh42": {
+        "trust_level": 0.7034388521115218,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh43": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh44": {
+        "trust_level": 0.951229424500714,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh45": {
+        "trust_level": 0.910403491061572,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh46": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh47": {
+        "trust_level": 0.6065306597126335,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh48": {
+        "trust_level": 0.847185095560632,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh49": {
+        "trust_level": 0.7184854455525527,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh50": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh51": {
+        "trust_level": 0.6774863909926622,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh52": {
+        "trust_level": 0.7939498941564189,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh53": {
+        "trust_level": 0.8263622542964407,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh54": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh55": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh56": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh57": {
+        "trust_level": 0.7267184169843676,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh58": {
+        "trust_level": 0.9265438333871121,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh59": {
+        "trust_level": 0.7325330330763264,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh60": {
+        "trust_level": 0.7388677289689481,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh61": {
+        "trust_level": 0.7271349031773896,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh63": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh64": {
+        "trust_level": 0.7356753326693589,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh65": {
+        "trust_level": 0.951229424500714,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh66": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh67": {
+        "trust_level": 0.6183234063857602,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh68": {
+        "trust_level": 0.951229424500714,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh69": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh70": {
+        "trust_level": 0.47333110197143036,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh71": {
+        "trust_level": 0.951229424500714,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh72": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh74": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh75": {
+        "trust_level": 0.778800783071405,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh77": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh78": {
+        "trust_level": 0.6806635504430263,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh79": {
+        "trust_level": 0.951229424500714,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh80": {
+        "trust_level": 0.951229424500714,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh81": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh82": {
+        "trust_level": 0.38095717297610915,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh83": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh84": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh85": {
+        "trust_level": 0.8884804357856012,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh86": {
+        "trust_level": 0.88040652240679,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh87": {
+        "trust_level": 0.9548374180359597,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh88": {
+        "trust_level": 0.8570309187570533,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh89": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh90": {
+        "trust_level": 0.9795122588850345,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh91": {
+        "trust_level": 0.2967773861580156,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh92": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh93": {
+        "trust_level": 0.7119594245938301,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh94": {
+        "trust_level": 0.27198445144133154,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh95": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh96": {
+        "trust_level": 0.9082694476500937,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh97": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh98": {
+        "trust_level": 0.7493795596364391,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh99": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh100": {
+        "trust_level": 0.886978447378634,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh101": {
+        "trust_level": 0.7025419126744095,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh102": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh103": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh104": {
+        "trust_level": 0.8142555162267959,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh105": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh106": {
+        "trust_level": 0.868730753077982,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh107": {
+        "trust_level": 0.47961815101518945,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh108": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh109": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh110": {
+        "trust_level": 0.7755551138543049,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh111": {
+        "trust_level": 0.619569846291296,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh112": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh113": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh114": {
+        "trust_level": 0.778800783071405,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh115": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh116": {
+        "trust_level": 0.37886097195274576,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh117": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh118": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh120": {
+        "trust_level": 0.9606840020256764,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh121": {
+        "trust_level": 0.5496994191830666,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh122": {
+        "trust_level": 0.5487998605968736,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh123": {
+        "trust_level": 0.951229424500714,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh124": {
+        "trust_level": 0.8716041251982387,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh125": {
+        "trust_level": 0.7929826858694318,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh126": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh127": {
+        "trust_level": 0.951229424500714,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh128": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh129": {
+        "trust_level": 0.5779302333336996,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh130": {
+        "trust_level": 0.8607079764250579,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh132": {
+        "trust_level": 0.3059916750951693,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh133": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh135": {
+        "trust_level": 0.7510747302577566,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh136": {
+        "trust_level": 0.7417411003148779,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh138": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh139": {
+        "trust_level": 0.7501966228431088,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh140": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh134": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh137": {
+        "trust_level": 0.6065306597126335,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh141": {
+        "trust_level": 0.5224546554785876,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh142": {
+        "trust_level": 0.9582694476500937,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh143": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh144": {
+        "trust_level": 0.835820585170429,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh145": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh146": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh147": {
+        "trust_level": 0.778800783071405,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh148": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh149": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh150": {
+        "trust_level": 0.7164283491978306,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh151": {
+        "trust_level": 0.7609564333979897,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh152": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh153": {
+        "trust_level": 0.7051478751249989,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh154": {
+        "trust_level": 0.6397874703668861,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh155": {
+        "trust_level": 0.29092884347645953,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh156": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh157": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh159": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh160": {
+        "trust_level": 0.951229424500714,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh161": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh158": {
+        "trust_level": 0.2822420937771233,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh162": {
+        "trust_level": 0.951229424500714,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh163": {
+        "trust_level": 0.7237637543992399,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh164": {
+        "trust_level": 0.7843051911579337,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh165": {
+        "trust_level": 0.7367783132719253,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh166": {
+        "trust_level": 0.763230583059358,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh167": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh168": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh170": {
+        "trust_level": 0.951229424500714,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh171": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh172": {
+        "trust_level": 0.7320780064971736,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh173": {
+        "trust_level": 0.6065306597126335,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh174": {
+        "trust_level": 0.7040775141554764,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh175": {
+        "trust_level": 0.6580431339483971,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh176": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh177": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh178": {
+        "trust_level": 0.9048374180359596,
+        "is_misbehaving": false,
+        "is_malicious": true
+    },
+    "veh179": {
+        "trust_level": 0.5714474091047895,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh180": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh181": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh182": {
+        "trust_level": 0.9548374180359597,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh183": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh184": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh185": {
+        "trust_level": 0.7137520944145993,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh187": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh188": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh189": {
+        "trust_level": 0.3140382237566959,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh190": {
+        "trust_level": 0.5301386271602377,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh192": {
+        "trust_level": 0.7257941627715155,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh191": {
+        "trust_level": 0.5278319073267995,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh193": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh194": {
+        "trust_level": 0.7555200811599463,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh195": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh196": {
+        "trust_level": 0.7241852290900451,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh197": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh198": {
+        "trust_level": 0.603540646681971,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh199": {
+        "trust_level": 0.5389873007687692,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh200": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh201": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh202": {
+        "trust_level": 0.6495660585338865,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh203": {
+        "trust_level": 0.8434899693886675,
+        "is_misbehaving": true,
+        "is_malicious": true
+    },
+    "veh204": {
+        "trust_level": 0.5511034530457262,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh205": {
+        "trust_level": 0.7887086424265117,
+        "is_misbehaving": false,
+        "is_malicious": false
+    },
+    "veh206": {
+        "trust_level": 1,
+        "is_misbehaving": false,
+        "is_malicious": false
+    }
+}

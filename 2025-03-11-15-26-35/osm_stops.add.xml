@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-03-11 15:26:41 by Eclipse SUMO netconvert Version 1.22.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <type-files value="${SUMO_HOME}\data\typemap\osmNetconvert.typ.xml,${SUMO_HOME}\data\typemap\osmNetconvertAerialway.typ.xml"/>
+        <osm-files value="osm_bbox.osm.xml.gz"/>
+    </input>
+
+    <output>
+        <output-file value="osm.net.xml.gz"/>
+        <output.street-names value="true"/>
+        <output.original-names value="true"/>
+        <ptstop-output value="osm_stops.add.xml"/>
+        <ptline-output value="osm_ptlines.xml"/>
+    </output>
+
+    <projection>
+        <proj.utm value="true"/>
+    </projection>
+
+    <processing>
+        <geometry.remove value="true"/>
+        <roundabouts.guess value="true"/>
+    </processing>
+
+    <tls_building>
+        <tls.discard-simple value="true"/>
+        <tls.join value="true"/>
+        <tls.guess-signals value="true"/>
+        <tls.default-type value="actuated"/>
+    </tls_building>
+
+    <ramp_guessing>
+        <ramps.guess value="true"/>
+    </ramp_guessing>
+
+    <edge_removal>
+        <keep-edges.by-vclass value="passenger,bus,tram,rail_urban,subway,cable_car,rail"/>
+    </edge_removal>
+
+    <junctions>
+        <junctions.join value="true"/>
+        <junctions.corner-detail value="5"/>
+    </junctions>
+
+    <railway>
+        <railway.topology.repair value="true"/>
+    </railway>
+
+</netconvertConfiguration>
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <busStop id="-8246940159" lane="-577752250#0_0" startPos="43.85" endPos="58.85" friendlyPos="true"/>
+    <busStop id="-8246940161" name="경북대학교북문건너" lane="-579612846_0" startPos="59.89" endPos="74.89" friendlyPos="true"/>
+    <busStop id="-8247753092" lane="-577716099_0" startPos="0.00" endPos="15.00" friendlyPos="true"/>
+    <busStop id="-8247753093" lane="-524335903_0" startPos="41.42" endPos="56.42" friendlyPos="true"/>
+    <busStop id="-8247753095" lane="-37400065#8_0" startPos="146.30" endPos="161.30" friendlyPos="true"/>
+    <busStop id="-8247767760" lane="-532888838#2_0" startPos="74.11" endPos="89.11" friendlyPos="true"/>
+    <busStop id="-8247845491" lane="-55414872_0" startPos="114.79" endPos="129.79" friendlyPos="true"/>
+    <busStop id="-8247845493" lane="-532888842#2_0" startPos="27.28" endPos="42.28" friendlyPos="true"/>
+    <busStop id="-8247845494" lane="-578066722#2_0" startPos="4.50" endPos="19.50" friendlyPos="true"/>
+    <busStop id="-8247845496" lane="-583504335#1_0" startPos="51.93" endPos="66.93" friendlyPos="true"/>
+    <busStop id="-8250779213" lane="-579612854_0" startPos="0.00" endPos="15.00" friendlyPos="true"/>
+    <busStop id="-8250795918" lane="-577716125#4_0" startPos="57.23" endPos="72.23" friendlyPos="true"/>
+    <busStop id="-8250795919" lane="-37402970#4_0" startPos="158.92" endPos="173.92" friendlyPos="true"/>
+    <busStop id="-8250795921" lane="-35971640#1_0" startPos="100.88" endPos="115.88" friendlyPos="true"/>
+    <busStop id="-8251028276" lane="-577716125#3_0" startPos="107.23" endPos="122.23" friendlyPos="true"/>
+    <busStop id="-8251028278" lane="-583504331_0" startPos="3.00" endPos="18.00" friendlyPos="true"/>
+    <busStop id="-8251034201" lane="-532888842#4_0" startPos="7.41" endPos="22.41" friendlyPos="true"/>
+    <busStop id="-8251501177" lane="-662280636#2_0" startPos="79.04" endPos="94.04" friendlyPos="true"/>
+    <busStop id="-8253827799" lane="-37402970#9_0" startPos="19.36" endPos="34.36" friendlyPos="true"/>
+    <busStop id="8246850564" lane="577777123#0_0" startPos="26.12" endPos="41.12" friendlyPos="true"/>
+    <busStop id="8246850565" lane="577777125_0" startPos="414.23" endPos="429.23" friendlyPos="true"/>
+    <busStop id="8246940158" lane="577752250#0_0" startPos="53.15" endPos="68.15" friendlyPos="true"/>
+    <busStop id="8246940160" name="경북대학교북문앞" lane="579612844_0" startPos="132.45" endPos="147.45" friendlyPos="true"/>
+    <busStop id="8247753089" lane="577777126_0" startPos="8.82" endPos="23.82" friendlyPos="true"/>
+    <busStop id="8247753090" lane="577777125_0" startPos="22.21" endPos="37.21" friendlyPos="true"/>
+    <busStop id="8247753091" lane="577710570_0" startPos="24.00" endPos="39.00" friendlyPos="true"/>
+    <busStop id="8247753094" lane="37400065#7_0" startPos="49.95" endPos="64.95" friendlyPos="true"/>
+    <busStop id="8247753096" lane="37400065#1_0" startPos="24.54" endPos="39.54" friendlyPos="true"/>
+    <busStop id="8247767759" lane="532888838#1_0" startPos="29.13" endPos="44.13" friendlyPos="true"/>
+    <busStop id="8247845492" lane="55414872_0" startPos="27.57" endPos="42.57" friendlyPos="true"/>
+    <busStop id="8247845495" lane="578066722#2_0" startPos="86.80" endPos="101.80" friendlyPos="true"/>
+    <busStop id="8250779214" lane="579612855_0" startPos="160.23" endPos="175.23" friendlyPos="true"/>
+    <busStop id="8250779215" lane="471338090_0" startPos="49.94" endPos="64.94" friendlyPos="true"/>
+    <busStop id="8250779216" lane="590206191_0" startPos="38.60" endPos="53.60" friendlyPos="true"/>
+    <busStop id="8250795917" lane="577716125#4_0" startPos="95.22" endPos="110.22" friendlyPos="true"/>
+    <busStop id="8250795920" lane="37402970#4_0" startPos="74.20" endPos="89.20" friendlyPos="true"/>
+    <busStop id="8250795922" lane="35971640#1_0" startPos="106.66" endPos="121.66" friendlyPos="true"/>
+    <busStop id="8250979387" lane="579775411_0" startPos="170.76" endPos="185.76" friendlyPos="true"/>
+    <busStop id="8250979388" lane="55483219#2_0" startPos="40.03" endPos="55.03" friendlyPos="true"/>
+    <busStop id="8250979389" lane="153224493#1_0" startPos="68.05" endPos="83.05" friendlyPos="true"/>
+    <busStop id="8250979390" lane="32813618_0" startPos="112.08" endPos="127.08" friendlyPos="true">
+        <access lane="1087527709#0_0" pos="24.22" length="21.67" friendlyPos="1"/>
+        <access lane="1087527710_0" pos="10.80" length="22.66" friendlyPos="1"/>
+        <access lane="153224493#1_0" pos="188.07" length="44.13" friendlyPos="1"/>
+        <access lane="471362306_0" pos="5.77" length="31.54" friendlyPos="1"/>
+        <access lane="471362319_0" pos="0.00" length="40.97" friendlyPos="1"/>
+    </busStop>
+    <busStop id="8251028275" lane="577716125#0_0" startPos="51.20" endPos="66.20" friendlyPos="true"/>
+    <busStop id="8251028277" lane="577716125#3_0" startPos="77.14" endPos="92.14" friendlyPos="true"/>
+    <busStop id="8251028279" lane="583504335#0_0" startPos="77.54" endPos="92.54" friendlyPos="true"/>
+    <busStop id="8251034200" lane="810729742#1_0" startPos="32.29" endPos="47.29" friendlyPos="true"/>
+    <busStop id="8251501176" lane="662280636#2_0" startPos="100.29" endPos="115.29" friendlyPos="true"/>
+    <busStop id="8253827798" lane="37402970#8_0" startPos="103.20" endPos="118.20" friendlyPos="true"/>
+</additional>
